@@ -1,12 +1,17 @@
 """Funniest One-Line World Prediction for 2030.
 
 One line, at most 180 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+Eerily plausible everyday life, with the flaky text as punchline.
 """
 import os
 
-TEXT = 'By 2030, your fridge will judge your midnight cheese, your car will negotiate with traffic, and your AI assistant will still text "so sorry, just saw this!" to plans you ignored.'
+# Midnight cheese is a funnier visual than oat milk, and the AI
+# sending the classic flaky text ties it to 2030.
+TEXT = (
+    "By 2030, your fridge will judge your midnight cheese, your "
+    "car will negotiate with traffic, and your AI assistant will "
+    "still text \"so sorry, just saw this!\" to plans you ignored."
+)
 
 
 def main():
