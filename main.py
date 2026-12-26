@@ -6,7 +6,8 @@ Eerily plausible everyday life, with the flaky text as punchline.
 import os
 
 # Midnight cheese is a funnier visual than oat milk, and the AI
-# sending the classic flaky text ties it to 2030.
+# sending the classic flaky text ties it to 2030 while keeping
+# the prediction eerily plausible rather than sci-fi.
 TEXT = (
     "By 2030, your fridge will judge your midnight cheese, your "
     "car will negotiate with traffic, and your AI assistant will "
